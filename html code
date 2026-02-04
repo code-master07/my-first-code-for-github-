@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+</head>
+<body>
+
+    <h1>Welcome to My Website</h1>
+    <p>Hello! My name is Baby. This is my first HTML project.</p>
+
+    <h2>About Me</h2>
+    <p>I am learning web development and this is my first website.</p>
+
+    <h2>My Hobbies</h2>
+    <ul>
+        <li>Coding</li>
+        <li>Learning new things</li>
+        <li>Using computer</li>
+    </ul>
+
+    <h2>My Favorite Website</h2>
+    <a href="https://www.google.com" target="_blank">Visit Google</a>
+
+    <br><br>
+
+    <button>Click Me</button>
+
+    <hr>
+
+    <footer>
+        <p>© 2026 My First Website</p>
+    </footer>
+
+</body>
+</html>
